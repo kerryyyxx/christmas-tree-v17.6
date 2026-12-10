@@ -4,6 +4,10 @@
 
 ![preview](preview.png)
 
+换个颜色就是另一棵树：
+
+![purple](preview-purple.png)
+
 ## 有什么
 
 **画面**
@@ -56,3 +60,4 @@ start index.html
 | `BULBS` | 彩灯颜色 |
 | `drawText()` 里的字符串 | 底部祝福语 |
 | `spawnSparks()` 的 `n` / `speed` | 烟花粒子数量与速度 |
+
